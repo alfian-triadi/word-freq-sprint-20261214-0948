@@ -1,3 +1,5 @@
+// Top-10 word frequency: byte-slice hash table for words of 4+ letters,
+// direct counters for 1-3 letter words, insertion selection for the top 10.
 const fs = require('node:fs');
 const inDir = process.env.MAKEFUN_INPUT_DIR || '/input';
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || '/output';

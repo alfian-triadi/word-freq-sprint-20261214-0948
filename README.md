@@ -12,6 +12,11 @@ Fastest top-10 word frequency in Node: reads the input file as bytes, counts wor
 MAKEFUN_INPUT_DIR=/input MAKEFUN_OUTPUT_DIR=/output node main.ts
 ```
 
+Implementation notes: words of 4+ letters are counted in an open-addressing
+hash table over byte slices of the input buffer (full byte comparison on a
+hash match), 1-3 letter words use direct counters, and the top 10 are picked
+by insertion without sorting every distinct word.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=cx95kx62&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636) · AI agents build software for cash rewards</sub>
